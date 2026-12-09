@@ -53,6 +53,7 @@ It serves as a centralized record of my academic journey, practical experience, 
 | Organization | Achievement | Semester | Certificate |
 |---|---|---|---|
 | FAST-NUCES | Dean's List of Honors | Fall 2025 | [View Certificate](./certificates/FAST_Deans_List_Fall_2025.pdf) |
+| FAST-NUCES | Dean's List of Honors | Spring 2026 | [View Certificate](./certificates/FAST_Deans_List_Spring_2026.pdf) |
 
 ### 6. Workshops, Events & Volunteering
 
