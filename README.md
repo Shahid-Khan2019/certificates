@@ -68,7 +68,7 @@ It serves as a centralized record of my academic journey, practical experience, 
 
 | Organization | Program | Certificate |
 |---|---|---|
-| Dubai Future Foundation & Dubai Centre for Artificial Intelligence | One Million Prompters – Prompt Engineering | [View Certificate](./certificates/Dubai_One_Million_Prompters.pdf) |
+| Dubai Future Foundation & Dubai Centre for Artificial Intelligence | One Million Prompters – Prompt Engineering | [View Certificate](./certificates/Shahid Ullah-Certificate(One Million Prompters).pdf) |
 
 ## 🎯 Purpose
 
