@@ -58,7 +58,15 @@ It serves as a centralized record of my academic journey, practical experience, 
 ### 6. Workshops, Events & Volunteering
 
 | Organization | Event / Activity | Date | Certificate |
-|---|---|---|---|
+|---|---|---|
+
+### 7. Courses & Training
+
+| Organization | Program | Certificate |
+|---|---|---|
+| Dubai Future Foundation & Dubai Centre for Artificial Intelligence | One Million Prompters – Prompt Engineering | [View Certificate](./certificates/Dubai_One_Million_Prompters.pdf) |
+
+---|
 | Young Engineers Development Committee (YEDC) | Young Engineers Leadership Summit 1.0 | August 4, 2023 | [View Certificate](./certificates/YEDC_Leadership_Summit.pdf) |
 | FAST-NUCES | DeenFest '24 – Participation | November 11–12, 2024 | [View Certificate](./certificates/FAST_DeenFest_2024_Participation.pdf) |
 | FAST-NUCES | Job Fair 2024 – Certificate of Appreciation | April 25, 2024 | [View Certificate](./certificates/FAST_Job_Fair_2024_Appreciation.pdf) |
